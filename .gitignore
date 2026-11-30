@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environnements et fichiers temporaires
+.env
+.DS_Store
+
+# Modèles expérimentaux (le modèle principal reste conservé)
+mnist_mlp_curves.keras
+mnist_mlp_weight_updates.keras
